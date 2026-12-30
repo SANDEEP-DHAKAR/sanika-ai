@@ -1,0 +1,25 @@
+# Exact versions tested on Windows 11 with Python 3.11
+PySide6-Essentials==6.12.1
+SQLAlchemy==2.1.10
+openai==3.74.1
+PyMySQL==1.2.4
+certifi==2026.11.20
+pydantic==2.14.4
+python-dotenv==1.2.4
+keyring==25.7.0
+psutil==7.2.2
+
+# Voice
+sounddevice==0.5.6
+numpy==2.4.6
+webrtcvad-wheels==2.0.14.post1
+onnxruntime==1.32.0
+piper-tts==1.9.2
+winrt-runtime==4.2.1
+winrt-Windows.Media.SpeechSynthesis==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+
+# Testing
+pytest==9.2.0

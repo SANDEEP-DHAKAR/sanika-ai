@@ -1,0 +1,19 @@
+# Secrets
+.env
+/config.py
+
+# Personal data
+/data/
+/logs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+
+# Editor
+.vscode/
+.idea/
